@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login Rápido & Seguro Logistica</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+<body>
+
+    <header class="bg-white shadow-sm p-3 mb-5">
+        <div class="container d-flex justify-content-center">
+            <h1 class="h4 text-uppercase fw-bold ">
+                <p> Rapido & Seguro <span class="badge bg-primary">Logistica</span></p>
+            </h1>
+        </div>
+    </header>
+
+    <main class="container d-flex align-items-center justify-content-center">
+        <div class="login login w-100 p-4 bg-white">
+            <div class="text-center mb-4">
+                <h2 class="h5">Login</h2>
+                <p class="text-muted small">Insira seus dados para acessar ao sistema</p>
+            </div>
+            <div class="text-center mb-4">
+
+                <img src="imagem.jpg" alt="Logo Rápido & Seguro Logística" class="img-fluid logo-img mb-3">
+
+                <h2 class="h5 text-muted">Seus dados:</h2>
+            </div>
+
+            <form>
+                <div class="mb-3">
+
+                    <label for="email" class="form-label">E-mail</label>
+                    <input type="email" class="form-control" id="email" placeholder="nome@email.com" required>
+
+                </div>
+                
+                <div class="mb-3">
+
+                    <label for="password" class="form-label">Senha</label>
+                    <input type="password" class="form-control" id="password" required>
+
+                </div>
+
+                <div class="d-grid gap-2">
+
+                    <button type="submit" class="btn btn-logistica bg-dark text-white">Entrar</button>
+
+                </div>
+
+                <div class="text-center mt-3">
+
+                    <a href="#" class="text-decoration-none small">Esqueci a minha senha</a>
+
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <div class="container">
+            
+            <small>© 2026 Rápido & Seguro Logistica - Todos os direitos reservados.</small>
+            <!-- simbolo Todos os direitos reservados (pesquisar isso quando o comando nao funcionar) -->
+            
+        </div>
+    </footer>
+
+    <style>
+        body { background-color: #464646; min-height: 100vh; display: flex; flex-direction: column; }
+        main { flex: 1; }
+        .login { max-width: 400px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        
+    </style>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
